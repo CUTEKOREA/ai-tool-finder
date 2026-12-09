@@ -52,12 +52,16 @@ The five requests in [`evals/evals.json`](evals/evals.json) were run with real w
 | 2 | after round-1 fixes (evals 3–5 rerun) | 19 / 22 |
 | 3 | after round-2 fixes (all five rerun) | 20 / 22 |
 | 4 | after round-3 fixes (all five rerun) | 20 / 22 |
+| 5 | after round-4 fixes (all five rerun) | 20 / 22 |
+| 6 | verdict ledger added (all five rerun) | 20 / 22 |
 
 What still fails or was not measured:
 
 - Eval 3: not every candidate's core feature and price could be confirmed on an official page.
-- Eval 4: the pick still rests on an unconfirmed free limit.
-- Round 4 fixed what round 3 found (free start kept as a preference, no guesses about your setup, no back-calculated prices, no "fits the size limit" from length alone, fewer all-on-hold answers). It also showed a new habit: shrinking what is left to check ("just confirm the summary language" while a credit limit was dropped silently; "costs $0" for a chain of tools whose free-plan support was unconfirmed). The rules added after round 4 for this (list every open item before saying "just check X", keep a known limit until it is shown gone, judge a tool chain as a whole, keep language support apart from output quality) **have not been re-evaluated.**
+- Eval 4: no candidate is confirmed to meet every condition, so there is no firm pick.
+- Round 5: more sentence rules did not move the score. Answers still said "fits the budget" for a tool chain with an unconfirmed link.
+- Round 6 replaced sentence rules with a **verdict ledger**: before writing, the agent fills one row per plan or tool chain, one cell per required condition (pass with the page and a quote / fail / unconfirmed with a reason), and the row's status follows mechanically. All five answers carried the ledger, and most round-5 issues were gone (scores for unconfirmed rows, unconfirmed picks ranked first, dropped credit limits). What remains: the prose sometimes still drifts from the ledger, and one answer held every candidate because the user gave no usage. The line added after round 6 for that last case (unknown usage does not put every candidate on hold) **has not been re-evaluated.**
+- Evals 3 and 4 have failed the same item since round 3. They fail on how complete the research is (every candidate fully confirmed; at least one candidate that meets every condition), not on rule-following.
 - One grader, one model. No baseline run without the skill.
 
 ## Files
