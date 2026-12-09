@@ -51,11 +51,13 @@ The five requests in [`evals/evals.json`](evals/evals.json) were run with real w
 | 1 | first draft | 18 / 22 |
 | 2 | after round-1 fixes (evals 3–5 rerun) | 19 / 22 |
 | 3 | after round-2 fixes (all five rerun) | 20 / 22 |
+| 4 | after round-3 fixes (all five rerun) | 20 / 22 |
 
 What still fails or was not measured:
 
 - Eval 3: not every candidate's core feature and price could be confirmed on an official page.
-- Eval 4: every candidate ended up "check first", so there was no usable pick. Round 3 added a rule for this case (one more decisive check, then "confirm X and it works"). **That final version has not been re-evaluated.**
+- Eval 4: the pick still rests on an unconfirmed free limit.
+- Round 4 fixed what round 3 found (free start kept as a preference, no guesses about your setup, no back-calculated prices, no "fits the size limit" from length alone, fewer all-on-hold answers). It also showed a new habit: shrinking what is left to check ("just confirm the summary language" while a credit limit was dropped silently; "costs $0" for a chain of tools whose free-plan support was unconfirmed). The rules added after round 4 for this (list every open item before saying "just check X", keep a known limit until it is shown gone, judge a tool chain as a whole, keep language support apart from output quality) **have not been re-evaluated.**
 - One grader, one model. No baseline run without the skill.
 
 ## Files
